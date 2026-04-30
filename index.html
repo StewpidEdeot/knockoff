@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blockfield</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="game">
+      <canvas id="world"></canvas>
+      <div class="hud">
+        <div class="topbar">
+          <div class="brand">Blockfield</div>
+          <div class="stats">
+            <span id="coords">0, 0, 0</span>
+            <span id="fps">60 fps</span>
+          </div>
+        </div>
+        <div class="crosshair" aria-hidden="true"></div>
+        <div class="message" id="message">Click to play</div>
+        <div class="hotbar" id="hotbar" aria-label="Block selector"></div>
+      </div>
+      <section class="pause" id="pause">
+        <h1>Blockfield</h1>
+        <p>WASD move, Space jump, Shift sprint, Control crouch. Left click breaks blocks, right click places blocks. Number keys and mouse wheel swap materials.</p>
+        <div class="seedbar">
+          <input id="seed" type="text" value="blockfield" aria-label="World seed" />
+          <button id="generate" type="button">Generate</button>
+        </div>
+        <button id="play">Play</button>
+      </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
